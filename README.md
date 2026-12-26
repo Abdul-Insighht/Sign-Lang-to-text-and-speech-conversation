@@ -1,5 +1,10 @@
 # Real-Time Sign Language to Text & Speech Converter
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![OpenCV](https://img.shields.io/badge/OpenCV-Hand%20Tracking-5C3EE8?logo=opencv&logoColor=white)](https://opencv.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
+
 Real-time computer vision accessibility application that translates ASL hand-sign gestures into text, spell-checked word suggestions, and offline spoken audio.
 
 ## Overview
